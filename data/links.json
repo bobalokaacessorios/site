@@ -41,7 +41,7 @@
     },
     {
       "label": "CATÁLOGOS",
-      "href": "catalogos/",
+      "href": "https://loja.infinitepay.io/bobaloka",
       "icon": "../../assets/icons/catalogo.svg",
       "primary": false
     },
