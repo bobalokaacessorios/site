@@ -1,5 +1,5 @@
 (function () {
-  const DATA_URL = new URL("../data/links.json", window.location.href).href;
+  const DATA_URL = new URL("data/links.json", window.location.href).href;
 
   function isSafeUrl(value) {
     if (!value || typeof value !== "string") {
@@ -91,7 +91,7 @@
         : null;
       const chevron = createEl("img", {
         class: "chev",
-        src: "../assets/icons/chevron.svg",
+        src: "assets/icons/chevron.svg",
         alt: "",
       });
       const href = new URL(item.href, window.location.href);

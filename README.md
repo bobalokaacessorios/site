@@ -2,8 +2,8 @@
 
 Site institucional da Bobaloka Acessórios.
 
-- `/` — página de marca (logo e o texto Acessórios)
-- `/links` — links da marca (conteúdo em `data/links.json`)
+- `/` — página principal com os links da marca (conteúdo em `data/links.json`)
+- `/links` — redireciona para `/`
 - `/links/catalogos` — catálogos Livre e Viva (conteúdo em `data/catalogos.json`)
 - `/links/admin` — painel para editar `/links` e `/links/catalogos` (login GitHub, só colaboradores)
 
@@ -13,8 +13,8 @@ Site institucional da Bobaloka Acessórios.
 python3 -m http.server 8765
 ```
 
-- Home: [http://127.0.0.1:8765/](http://127.0.0.1:8765/)
-- Links: [http://127.0.0.1:8765/links](http://127.0.0.1:8765/links)
+- Home (links): [http://127.0.0.1:8765/](http://127.0.0.1:8765/)
+- Links: [http://127.0.0.1:8765/links](http://127.0.0.1:8765/links) (redireciona para a home)
 - Catálogos: [http://127.0.0.1:8765/links/catalogos](http://127.0.0.1:8765/links/catalogos)
 - Admin: [http://127.0.0.1:8765/links/admin](http://127.0.0.1:8765/links/admin)
 
@@ -31,8 +31,8 @@ O admin grava `data/links.json` no repositório `bobalokaacessorios/site`.
 ## Estrutura
 
 ```
-index.html              Home da marca
-links/index.html        Página pública de links
+index.html              Página principal (links da marca)
+links/index.html        Redireciona /links para /
 links/catalogos/        Catálogos da marca
 links/admin/            Painel de edição
 data/links.json         Conteúdo editável de /links
